@@ -33,4 +33,9 @@
     <string name="profiles_title">Macro Profiles</string>
     <string name="notification_channel">Macro Status</string>
     <string name="notification_running">Bee Swarm Macro is running</string>
+    <string name="play_fruit_raid">PLAY FRUIT RAID DEMO</string>
+    <string name="game_wave_fmt">Wave %1$d</string>
+    <string name="game_hp_fmt">HP %1$d</string>
+    <string name="game_energy_fmt">Energy %1$d</string>
+    <string name="game_fruit_fmt">Fruit %1$s</string>
 </resources>
