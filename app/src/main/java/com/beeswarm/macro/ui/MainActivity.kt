@@ -82,6 +82,10 @@ class MainActivity : AppCompatActivity() {
         findViewById<MaterialButton>(R.id.btnSettings).setOnClickListener {
             startActivity(Intent(this, SettingsActivity::class.java))
         }
+
+        findViewById<MaterialButton>(R.id.btnFruitRaid).setOnClickListener {
+            startActivity(Intent(this, FruitRaidGameActivity::class.java))
+        }
     }
 
     private fun startMacro() {
